@@ -1,0 +1,122 @@
+canonical_identifier: bkk:krp/KR6r0142/v1
+canonical_location: https://kanripo.org/bkk/KR6r0142/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 破邪論
+  identifiers:
+    alt_id:
+    - T52n2109
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T52/T52n2109.xml
+    old_id: T52n2109
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit2
+- short: 元
+  label: 元
+  source_xml_id: wit3
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: 明
+  label: 明
+  source_xml_id: wit1
+- short: 麗-CB
+  label: 麗-CB
+  source_xml_id: wit5
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 宮-CB
+  label: 宮-CB
+  source_xml_id: wit8
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6r0142_000.yaml, hash: 'sha256:5c620989dfe212659abde5a6ab34eda32c0965715cee280ab491d456579a4d54'}
+  - {seq: 1, filename: KR6r0142_001.yaml, hash: 'sha256:74554d2757651c05a6b6068210e3527fbda4f56bb99df7c5de6d3807c407a906'}
+  - {seq: 2, filename: KR6r0142_002.yaml, hash: 'sha256:20f07d36281f890025a3317c9ef76a6271106cf7797de51f0572e505ade27c5a'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6r0142_001.markers.yaml, hash: 'sha256:9035ba543680e1a4284f479ed896920374482285646770f0522e13d120f1e476'}
+  - {seq: 2, role: markers, filename: assets/KR6r0142_002.markers.yaml, hash: 'sha256:b4e7fe6f1ecc52a3fb2e935e17e8801ec996185e502e5834091ca15f2ea7d269'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6r0142_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 11840
+  label: 破邪論卷上
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0142_T_001-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 襄陽法琳法師集序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0142_T_001-mulu-2
+    span:
+    - body
+    - 692
+    - 692
+  label: 上殿下破邪論啟
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0142_T_001-mulu-3
+    span:
+    - body
+    - 1197
+    - 1197
+  label: 大史令朝散大夫臣傅奕上減省寺塔廢僧尼事十有一條
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0142_T_001-mulu-4
+    span:
+    - body
+    - 2589
+    - 2589
+  label: 上秦王啟
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0142_T_001-mulu-5
+    span:
+    - body
+    - 4069
+    - 4069
+  label: 破邪論
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0142_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 9297
+  label: 破邪論卷下
+  type: juan
+  level: 1
+hash: sha256:7e6dfe9709a4ae5d5d4e4db029f209168e3ab76db2992ac5d5a643417223a7c1
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

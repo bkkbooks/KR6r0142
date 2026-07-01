@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6r0142/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 破邪論
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T52/T52n2109.xml
+    old_id: T52n2109
+hash: sha256:5c620989dfe212659abde5a6ab34eda32c0965715cee280ab491d456579a4d54
